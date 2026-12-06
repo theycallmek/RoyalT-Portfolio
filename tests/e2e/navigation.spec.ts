@@ -31,6 +31,9 @@ test("external posts link out in a new tab", async ({ page }) => {
   await expect(
     page.locator("#write").getByRole("link", { name: /The Case Reopened/ }),
   ).toHaveAttribute("href", "https://thecasereopened.collie-truck.ts.net");
+  await expect(
+    page.locator("#write").getByRole("link", { name: /Grading on a Curve/ }),
+  ).toHaveAttribute("href", "https://gradingonacurve.collie-truck.ts.net");
 });
 
 test("page is grouped into code, make, write, about with subsections inside", async ({
